@@ -17,6 +17,23 @@ Se utilizó el dataset público *USGS Historical Statistics for Mineral and Mate
 3. **Visualizaciones (`matplotlib`/`seaborn`):** cuatro gráficos guardados en `figs/` (evolución de precios reales base 100, top 10 caídas porcentuales, producción mundial de cobre y hierro, y registros por métrica) desde [notebooks/01_analisis_mineria_usgs.ipynb](notebooks/01_analisis_mineria_usgs.ipynb).
 4. **Dashboard (Power BI):** carga del CSV limpio con 3 KPIs (precio real promedio, variación histórica y producción mundial), 4 visuales y filtros por mineral, década y métrica (ver `dashboard/`).
 
+## Dashboard y gráficos principales
+
+<!-- Si subiste la captura de Power BI, dejá esta línea: -->
+[dashboard/vista_tablero.png]
+
+### Evolución de precios reales (1900–2023)
+[figs/01_evolucion_precios_reales.png]
+
+### Mayores caídas de precio real
+[figs/02_caidas_precio_real.png]
+
+### Producción mundial de cobre y hierro
+[figs/03_produccion_mundial_cobre_hierro.png]
+
+### Registros por métrica
+[figs/04_registros_por_metrica.png]
+
 ## Hallazgos principales
 - Entre los minerales con al menos 20 años de registro, los mayores abarataramientos reales ocurrieron en diamante industrial (-99,9%), gemas (-99,8%) e indio (-98,8%), mientras que los metales del grupo platino (+971,8%) y el silicio (+383,5%) lideraron las subas.
 - En producción mundial, tanto el cobre como el mineral de hierro muestran una expansión sostenida a lo largo del siglo XX y XXI.
