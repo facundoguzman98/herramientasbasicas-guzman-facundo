@@ -2,7 +2,7 @@
 
 - **Autor:** Facundo Leonel Guzmán
 - **Curso:** Herramientas básicas para el Análisis de Datos — Centro de e-Learning UTN BA
-- **Cohorte:** [Comisión 186376]
+- **Cohorte:** Comisión 186376
 - **Modalidad:** Individual
 
 ## Objetivo
