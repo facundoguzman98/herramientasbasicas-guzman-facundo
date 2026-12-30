@@ -1,0 +1,25 @@
+# Análisis Histórico de Minerales y Precios Reales (USGS, 1900–2023)
+
+- **Autor:** Facundo Leonel Guzmán
+- **Curso:** Herramientas básicas para el Análisis de Datos — Centro de e-Learning UTN BA
+- **Cohorte:** [Completar número de cohorte]
+- **Modalidad:** Individual
+
+## Objetivo
+Analizar la evolución del precio real (en dólares constantes de 1998 por tonelada métrica) y la producción mundial de minerales clave entre 1900 y 2023, identificando qué commodities se abaratarón o encarecieron más en el largo plazo.
+
+## Dataset
+Se utilizó el dataset público *USGS Historical Statistics for Mineral and Material Commodities (Data Series 140)* publicado en [datasets/us-mineral-statistics](https://github.com/datasets/us-mineral-statistics). El archivo original [data/raw/mineral-statistics.csv](data/raw/mineral-statistics.csv) contiene **78.606 filas × 7 columnas** (6,07 MB), cubriendo **84 minerales**, **124 años (1900–2023)** y **85 métricas**.
+
+## Pasos realizados
+1. **Auditoría y limpieza (`pandas`):** verificación de tipos, **0 duplicados exactos** y **1.505 nulos en `value`** (1,91%), explicados en su totalidad por los códigos oficiales en `flag` (`W`: 1.492, `E`: 9, `(2)`: 2, `< 100,000`: 2). Se añadieron las columnas `decada` y `tiene_valor` y se exportó la base limpia en UTF-8 a [data/processed/mineria_usgs_limpio.csv](data/processed/mineria_usgs_limpio.csv).
+2. **Detección de outliers (IQR y p1–p99):** en `Unit value (98$/t)` (*n* = 10.253) se obtuvo mediana de $629/t y 1.786 valores sobre el límite superior IQR ($28.101,80/t), correspondientes a metales preciosos y gemas (no son errores de carga).
+3. **Visualizaciones (`matplotlib`/`seaborn`):** cuatro gráficos guardados en `figs/` (evolución de precios reales base 100, top 10 caídas porcentuales, producción mundial de cobre y hierro, y registros por métrica) desde [notebooks/01_analisis_mineria_usgs.ipynb](notebooks/01_analisis_mineria_usgs.ipynb).
+4. **Dashboard (Power BI):** carga del CSV limpio con 3 KPIs (precio real promedio, variación histórica y producción mundial), 4 visuales y filtros por mineral, década y métrica (ver `dashboard/`).
+
+## Hallazgos principales
+- Entre los minerales con al menos 20 años de registro, los mayores abarataramientos reales ocurrieron en diamante industrial (-99,9%), gemas (-99,8%) e indio (-98,8%), mientras que los metales del grupo platino (+971,8%) y el silicio (+383,5%) lideraron las subas.
+- En producción mundial, tanto el cobre como el mineral de hierro muestran una expansión sostenida a lo largo del siglo XX y XXI.
+
+## Citas y fuentes
+- U.S. Geological Survey (USGS) — *Historical Statistics for Mineral and Material Commodities (Data Series 140)*. Repositorio: https://github.com/datasets/us-mineral-statistics
