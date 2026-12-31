@@ -9,17 +9,15 @@
 
 Analizar la evolución del precio real (USD constantes de 1998/t) y la producción mundial de minerales entre 1900 y 2023, e identificando sus principales tendencias.
 
-## Preguntas de análisis
-
-**Pregunta principal:** ¿Cómo evolucionaron los precios reales y la producción mundial de minerales entre 1900 y 2023, y cuáles experimentaron los mayores cambios?
-
-**Subpreguntas:**
-- ¿Qué minerales registraron los mayores abaratamientos y encarecimientos reales?
-- ¿Cómo evolucionó la producción mundial de cobre y hierro?
-
 ## Dataset
 
-Se utilizó *USGS Historical Statistics for Mineral and Material Commodities* (Data Series 140), [U.S. Geological Survey](https://github.com/datasets/us-mineral-statistics). `data/raw/mineral-statistics.csv` contiene 78.606 filas, 7 columnas, 84 minerales y 124 años. Los precios están en dólares constantes.
+1. Pregunta de investigación
+
+¿Cómo evolucionaron el precio real (USD constantes de 1998/t) y la producción mundial de los principales minerales entre 1900 y 2023, y cuáles se abarataron o encarecieron más en el largo plazo?
+
+2. Selección y justificación del dataset
+
+Se seleccionó el conjunto de datos USGS Historical Statistics for Mineral and Material Commodities (Data Series 140), publicado por el Servicio Geológico de Estados Unidos (USGS). Se eligió por su confiabilidad como fuente oficial, su amplitud histórica y la disponibilidad de información sobre precios reales y producción mundial de distintos minerales. Su cobertura temporal, entre 1900 y 2023, permite analizar tendencias y comparar la evolución de los principales minerales a largo plazo
 
 ## Pasos Realizados
 
