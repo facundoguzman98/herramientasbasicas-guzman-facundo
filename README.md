@@ -37,4 +37,4 @@ Se utilizó el dataset público *USGS Historical Statistics for Mineral and Mate
 
 ## Citas y fuentes
 - U.S. Geological Survey (USGS) — *Historical Statistics for Mineral and Material Commodities (Data Series 140)*. Repositorio: https://github.com/datasets/us-mineral-statistics
-- "Gráficos elaborados con Python (Matplotlib/Seaborn) a partir de los datos del USGS."
+- Gráficos elaborados con Python (Matplotlib/Seaborn) a partir de los datos del USGS.
