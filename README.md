@@ -28,6 +28,10 @@ Se utilizó *USGS Historical Statistics for Mineral and Material Commodities* (D
 3. **Exploración:** se crearon cuatro gráficos con Matplotlib y Seaborn: evolución de precios reales (base 100), mayores caídas porcentuales, producción de cobre y hierro, y registros por métrica. Notebook: `notebooks/01_analisis_mineria_usgs.ipynb`.
 4. **Dashboard:** se desarrolló en Power BI con 3 KPIs (valor promedio, cantidad de minerales y años registrados), 3 visualizaciones (líneas, barras y tabla) y filtros por métrica, mineral y década. Archivo: `dashboard/tablero_mineria.pbix`.
 
+## Dashboard en Power BI
+
+![Dashboard de análisis de minerales](dashboard/dashboard.png)
+
 ## Hallazgos principales
 
 Entre los minerales con al menos 20 años de registro, los mayores abaratamientos reales fueron diamante industrial (-99,9%), gemas (-99,8%) e indio (-98,8%). Los metales del grupo platino (+971,8%) y el silicio (+383,5%) lideraron las subas. La producción mundial de cobre y hierro se expandió sostenidamente.
