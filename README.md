@@ -15,7 +15,7 @@ Se utilizó el dataset público *USGS Historical Statistics for Mineral and Mate
 1. **Auditoría y limpieza (`pandas`):** verificación de tipos, **0 duplicados exactos** y **1.505 nulos en `value`** (1,91%), explicados en su totalidad por los códigos oficiales en `flag` (`W`: 1.492, `E`: 9, `(2)`: 2, `< 100,000`: 2). Se añadieron las columnas `decada` y `tiene_valor` y se exportó la base limpia en UTF-8 a [data/processed/mineria_usgs_limpio.csv](data/processed/mineria_usgs_limpio.csv).
 2. **Detección de outliers (IQR y p1–p99):** en `Unit value (98$/t)` (*n* = 10.253) se obtuvo mediana de $629/t y 1.786 valores sobre el límite superior IQR ($28.101,80/t), correspondientes a metales preciosos y gemas (no son errores de carga).
 3. **Visualizaciones (`matplotlib`/`seaborn`):** cuatro gráficos guardados en `figs/` (evolución de precios reales base 100, top 10 caídas porcentuales, producción mundial de cobre y hierro, y registros por métrica) desde [notebooks/01_analisis_mineria_usgs.ipynb](notebooks/01_analisis_mineria_usgs.ipynb).
-4. **Dashboard (Power BI):** carga del CSV limpio con 3 KPIs (precio real promedio, variación histórica y producción mundial), 4 visuales y filtros por mineral, década y métrica [dashboard/tablero_mineria.pbix](dashboard/tablero_mineria.pbix).
+4. **Dashboard (Power BI):** construido en [dashboard/tablero_mineria.pbix](dashboard/tablero_mineria.pbix) con el CSV limpio, 3 KPIs (valor promedio, cantidad de minerales y años registrados), 3 visuales (líneas, barras y tabla) y filtros por métrica, mineral y década.
 
 <h2>Dashboard y gráficos principales</h2>
 
