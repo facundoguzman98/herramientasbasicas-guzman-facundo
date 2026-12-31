@@ -9,7 +9,10 @@
 Analizar la evolución del precio real (en dólares constantes de 1998 por tonelada métrica) y la producción mundial de minerales clave entre 1900 y 2023, identificando qué commodities se abarataron o encarecieron más en el largo plazo.
 
 ## Dataset
-Se utilizó el dataset público *USGS Historical Statistics for Mineral and Material Commodities (Data Series 140)* publicado en [datasets/us-mineral-statistics](https://github.com/datasets/us-mineral-statistics). El archivo original [data/raw/mineral-statistics.csv](data/raw/mineral-statistics.csv) contiene **78.606 filas × 7 columnas** (6,07 MB), cubriendo **84 minerales**, **124 años (1900–2023)** y **85 métricas**. Se eligió por ser una fuente oficial con más de un siglo de datos en dólares constantes, evitando distorsiones por inflación.
+
+- **Definición de la pregunta:** ¿Cómo evolucionaron el precio real (USD constantes de 1998/t) y la producción mundial de los principales minerales entre 1900 y 2023, y cuáles se abarataron o encarecieron más en el largo plazo?
+- **Elección:** *USGS Historical Statistics for Mineral and Material Commodities (Data Series 140)*, disponible en [datasets/us-mineral-statistics](https://github.com/datasets/us-mineral-statistics) y guardado en [data/raw/mineral-statistics.csv](data/raw/mineral-statistics.csv) (78.606 filas × 7 columnas, 84 minerales, 124 años).
+- **Justificación:** es una fuente oficial histórica en dólares constantes (sin distorsiones por inflación) y cumple con el tamaño sugerido.
 
 ## Pasos realizados
 1. **Auditoría y limpieza (`pandas`):** verificación de tipos, **0 duplicados exactos** y **1.505 nulos en `value`** (1,91%), explicados en su totalidad por los códigos oficiales en `flag` (`W`: 1.492, `E`: 9, `(2)`: 2, `< 100,000`: 2). Se añadieron las columnas `decada` y `tiene_valor` y se exportó la base limpia en UTF-8 a [data/processed/mineria_usgs_limpio.csv](data/processed/mineria_usgs_limpio.csv).
