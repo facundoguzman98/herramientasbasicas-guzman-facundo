@@ -7,17 +7,20 @@
 
 ## Objetivo
 
-Analizar la evolución del precio real (USD constantes de 1998/t) y la producción mundial de minerales entre 1900 y 2023, e identificando sus principales tendencias.
+Analizar la evolución histórica de los precios reales y la producción mundial de los principales minerales entre 1900 y 2023, identificando sus principales tendencias.
 
 ## Dataset
 
-1. Pregunta de investigación
+### Pregunta de investigación
 
 ¿Cómo evolucionaron el precio real (USD constantes de 1998/t) y la producción mundial de los principales minerales entre 1900 y 2023, y cuáles se abarataron o encarecieron más en el largo plazo?
 
-2. Selección y justificación del dataset
+### Selección y justificación del dataset
 
-Se seleccionó el conjunto de datos USGS Historical Statistics for Mineral and Material Commodities (Data Series 140), publicado por el Servicio Geológico de Estados Unidos (USGS). Se eligió por su confiabilidad como fuente oficial, su amplitud histórica y la disponibilidad de información sobre precios reales y producción mundial de distintos minerales. Su cobertura temporal, entre 1900 y 2023, permite analizar tendencias y comparar la evolución de los principales minerales a largo plazo
+Para realizar este análisis se seleccionó el conjunto de datos *USGS Historical Statistics for Mineral and Material Commodities* (Data Series 140), publicado por el Servicio Geológico de Estados Unidos (USGS).
+
+Se eligió esta fuente por su confiabilidad, su amplitud histórica y la disponibilidad de información sobre los precios reales y la producción mundial de distintos minerales. Su cobertura temporal, desde 1900 hasta 2023, permite estudiar tendencias de largo plazo y comparar la evolución de diferentes commodities minerales.
+
 
 ## Pasos Realizados
 
